@@ -1,0 +1,6 @@
+{
+  "Name": "Demo Queue",
+  "ProjectType": "Process",
+  "Description": "A Understanding of queue",
+  "MainFile": "Main.xaml"
+}
